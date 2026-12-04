@@ -1,0 +1,68 @@
+.SearchBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 25px;
+    padding: 0 15px;
+}
+
+.search-heading {
+    color: #334155;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.search-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 380px;
+}
+
+.search-form .MuiTextField-root {
+    flex: 1;
+    min-width: 0;
+    background: white;
+    border-radius: 8px;
+}
+
+.search-form .MuiOutlinedInput-root {
+    border-radius: 12px;
+}
+
+.search-form .MuiOutlinedInput-root.Mui-focused fieldset {
+    border-color: #4f46e5;
+    border-width: 2px;
+}
+
+.search-form .MuiButton-root {
+    padding: 10px 20px;
+    border-radius: 12px;
+    background: #4f46e5;
+    font-weight: 600;
+    text-transform: none;
+    font-size: 14px;
+    box-shadow: 0 5px 12px rgba(79, 70, 229, 0.2);
+}
+
+.search-form .MuiButton-root:hover {
+    background: #3730a3;
+}
+
+.error-message {
+    color: #dc2626;
+    font-weight: 500;
+    margin-top: 15px;
+}
+
+@media (max-width: 400px) {
+    .search-form {
+        gap: 8px;
+    }
+    .search-form .MuiButton-root {
+        padding: 10px 14px;
+    }
+}

@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+
+# Editor files
+.vscode/
+.env
+node_modules/

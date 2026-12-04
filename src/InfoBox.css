@@ -1,0 +1,98 @@
+.InfoBox {
+    display: flex;
+    justify-content: center;
+    margin: 35px 0;
+    padding: 0 15px;
+}
+
+.cardContainer {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.weather-card {
+    width: 100%;
+    max-width: 380px;
+    border-radius: 22px !important;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 15px 40px rgba(30, 58, 138, 0.18) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.weather-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(30, 58, 138, 0.25) !important;
+}
+
+.weather-card .MuiCardMedia-root {
+    object-fit: cover;
+}
+
+.weather-content {
+    padding: 22px !important;
+    text-align: center;
+}
+
+.weather-icon {
+    margin-bottom: 8px;
+}
+
+.city-name {
+    color: #1e293b;
+    font-weight: 700 !important;
+    margin-bottom: 8px !important;
+}
+
+.temperature {
+    color: #4338ca;
+    font-weight: 800 !important;
+    margin: 8px 0 !important;
+    text-shadow: 2px 3px 5px rgba(67, 56, 202, 0.15);
+}
+
+.weather-condition {
+    color: #64748b;
+    font-size: 17px !important;
+    font-weight: 500 !important;
+    text-transform: capitalize;
+    margin-bottom: 22px !important;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.weather-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 13px 8px;
+    border: 1px solid #e0e7ff;
+    border-radius: 13px;
+    background: #f8faff;
+}
+
+.weather-detail span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.weather-detail strong {
+    color: #312e81;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+@media (max-width: 400px) {
+    .weather-content {
+        padding: 17px !important;
+    }
+    .temperature {
+        font-size: 42px !important;
+    }
+}
