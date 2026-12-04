@@ -1,14 +1,13 @@
 # ☀️ Weatherly – Your Smart Weather Companion
 
 Weatherly is a React-based weather application that helps users check real-time weather information for any city. It provides a clean and user-friendly interface with weather details powered by the OpenWeatherMap API.
-
 ## 📸 Screenshots
 
-### Weatherly – Main Interface
-![Weatherly Main Interface](screenshots/weatherly-home.png)
+### Weatherly - Main Interface
+![Weatherly Home](screenshots/weatherly-home.png)
 
 ### Weather Information Card
-![Weather Information Card](screenshots/weatherly-card.png)
+![Weatherly Card](screenshots/weatherly-card.png)
 
 ## ✨ Features
 
